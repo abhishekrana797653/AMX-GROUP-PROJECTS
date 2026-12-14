@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --m-base: #fefefe;
+  --m-bone: #f3efe6;
+  --m-gold: #c69b57;
+  --m-gold-ink: #885e24;
+  --m-gold-deep: #a37530;
+  --m-gold-lift: #dcb87c;
+  --m-bronze: #a68c6d;
+  --m-earth: #57534a;
+  --m-stone: #918b7d;
+  --m-ink: #3f3b33;
+  --m-quiet: #6c665b;
+  --border: rgba(87, 83, 74, 0.14);
+  --border-strong: rgba(87, 83, 74, 0.26);
+  --dark: #141311;
+  --radius: 0px;
+  --gutter: clamp(1.25rem, 4vw, 4.75rem);
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--m-base);
+    color: var(--m-ink);
+    font-family: 'Jost', 'Helvetica Neue', sans-serif;
+    font-weight: 300;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: clip;
+  }
+
+  body {
+    margin: 0;
+    background-color: var(--m-base);
+    color: var(--m-ink);
+    overflow-x: clip;
+  }
+
+  h1, h2, h3, h4, .font-serif {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 300;
+  }
+}
+
+/* Custom hairline rules & architectural precision */
+.mrq-eyebrow {
+  font-family: 'Jost', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--m-gold-ink);
+}
+
+.mrq-eyebrow-light {
+  font-family: 'Jost', sans-serif;
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.28em;
+  text-transform: uppercase;
+  color: var(--m-gold-lift);
+}
+
+.mrq-header {
+  height: 86px;
+  background: rgba(254, 254, 254, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid rgba(87, 83, 74, 0.12);
+}
+
+.mrq-nav-link {
+  font-family: 'Jost', sans-serif;
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--m-ink);
+  transition: color 0.3s var(--ease);
+}
+
+.mrq-nav-link:hover {
+  color: var(--m-gold-ink);
+}
+
+/* Subtle paper grain overlay */
+.mrq-grain {
+  background-image: radial-gradient(rgba(87, 83, 74, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--m-bone);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--m-bronze);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--m-gold-ink);
+}
